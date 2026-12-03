@@ -490,6 +490,65 @@ export const BLOG_POSTS: BlogPost[] = [
       "scheduling-online-exercise-support-across-time-zones",
     ],
   },
+  {
+    slug: "home-exercise-routine-traveling-between-japan-and-abroad",
+    title:
+      "Keeping a Home Exercise Routine While Traveling Between Japan and Abroad",
+    metaTitle:
+      "Home Exercise Routine When Traveling Between Japan & Abroad | Japanese Support",
+    description:
+      "If you split time between Japan and your home abroad, here is how to keep a simple home exercise routine going through long flights, jet lag, and changing living spaces, with support in Japanese.",
+    category: "Daily Routine",
+    date: "2026-12-03",
+    keywords: [
+      "home exercise routine while traveling Japan",
+      "keep exercising during trip back to Japan",
+      "travel exercise routine Japanese speakers abroad",
+    ],
+    summary:
+      "When you travel between Japan and your home abroad, aim for a short, portable routine you can do almost anywhere rather than trying to keep your full schedule. Decide on one or two simple movements before you leave, ease back in gradually after long flights and jet lag, and adjust to the space you have. This is exercise support in Japanese, not a replacement for local medical care; if you have strong pain, numbness, weakness, a sudden change, or pain after a fall, please contact local medical services first.",
+    intro: [
+      "Many Japanese speakers living abroad spend weeks in Japan for a trip home, a family visit, or work, and then return to their life overseas. Each move brings a long flight, jet lag, a different bed and room, and a different daily rhythm, and a home exercise routine is often the first thing to slip.",
+      "This article offers a practical way to keep some movement going through those transitions and to restart smoothly when you settle back in.",
+    ],
+    sections: [
+      {
+        h2: "Pick a short, portable routine before you leave",
+        paragraphs: [
+          "Instead of trying to keep your full routine, choose one or two simple movements that need little space or equipment, such as standing up from a chair, heel raises while holding a counter, marching in place, or gentle stretches. Try them once at home before the trip so they feel familiar.",
+          "Set a minimum, such as five minutes on days when the schedule is full. On busy days, the goal is simply not to let movement drop to zero.",
+        ],
+      },
+      {
+        h2: "Long flights, jet lag, and easing back in",
+        paragraphs: [
+          "Long flights mean many hours of sitting. When it is safe and allowed, standing up, walking the aisle, or moving your ankles from time to time can help you feel less stiff on arrival.",
+          "Jet lag and travel fatigue can change how your body feels for the first few days. Start with a lighter amount than usual, notice how you feel the next day, and build back up gradually. If you notice unusual pain or discomfort during or after exercise, stop and consider seeking medical advice.",
+        ],
+      },
+      {
+        h2: "Adjust to the space you have, then restart at home",
+        paragraphs: [
+          "Living spaces in Japan and abroad can differ, from room size and flooring to whether you sit on the floor or on chairs. Adapt the routine to what is available, and check for clutter, slippery floors, or poor lighting before you move.",
+          "In an online session held in Japanese over Google Meet, we can talk through a routine that works in both places and how to restart after the trip. It does not replace local medical care or local physical therapy; if you have strong pain, numbness, weakness, a sudden change, or pain after a fall, please contact local medical services first. The first session is 60 minutes for $79, with payment after scheduling.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Can I join a session while I am staying in Japan?",
+        a: "Yes. If you can connect to Google Meet and have a little space to move, you can join from wherever you are staying. Please let us know your location when scheduling so we can find a suitable time.",
+      },
+      {
+        q: "I stopped exercising during my trip. Where should I restart?",
+        a: "Rather than returning straight to your previous amount, start a little lighter and build back up while noticing how you feel the next day. The right amount depends on your fitness and any areas of concern, and we can organize it together in a session.",
+      },
+    ],
+    related: [
+      "scheduling-online-exercise-support-across-time-zones",
+      "continue-home-exercise-after-physical-therapy",
+    ],
+  },
 ];
 
 export function getPost(slug: string): BlogPost | undefined {
