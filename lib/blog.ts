@@ -549,6 +549,64 @@ export const BLOG_POSTS: BlogPost[] = [
       "continue-home-exercise-after-physical-therapy",
     ],
   },
+  {
+    slug: "prepare-first-online-exercise-session-japanese",
+    title: "How to Prepare for Your First Online Exercise Session in Japanese",
+    metaTitle:
+      "Preparing for Your First Online Exercise Session in Japanese | Checklist",
+    description:
+      "A simple checklist for your first online exercise support session in Japanese: setting up Google Meet, your camera and space, what to wear, and which notes and questions to bring.",
+    category: "Getting Started",
+    date: "2026-12-07",
+    keywords: [
+      "first online exercise session preparation",
+      "online exercise support in Japanese checklist",
+      "Google Meet exercise session camera setup",
+    ],
+    summary:
+      "To get the most from your first online exercise session in Japanese, test Google Meet on your device beforehand, set up a camera spot where your whole body is visible from about 2 to 3 meters away, wear clothes that are easy to move in, and jot down your concerns and questions. This is exercise support in Japanese, not a replacement for local medical care; if you have strong pain, numbness, weakness, a sudden change, or pain after a fall, please contact local medical services first.",
+    intro: [
+      "If you have never joined an exercise session by video call, it is natural to wonder what to prepare. A little setup before the day makes it easier to show how you move and to talk through your concerns in Japanese.",
+      "This article walks through a simple checklist covering your device, your space, and the notes worth bringing.",
+    ],
+    sections: [
+      {
+        h2: "Check your device and connection",
+        paragraphs: [
+          "Sessions are held on Google Meet. A day or two before, open the link on the device you plan to use, and check that your camera, microphone, and speaker work. A laptop or tablet on a stable surface is usually easier than holding a phone.",
+          "Join a few minutes early on the day. Please also double-check the session time in your own time zone, since the time difference with Japan can be easy to misread.",
+        ],
+      },
+      {
+        h2: "Set up your space and what to wear",
+        paragraphs: [
+          "Choose a spot where you can stand back about 2 to 3 meters from the camera so your whole body is visible. Good lighting helps, and a sturdy chair nearby is useful for simple movements such as standing up and sitting down.",
+          "Clear away clutter and anything you might trip on, and check that the floor is not slippery. Wear comfortable clothes that let you move easily and that make your posture easy to see.",
+        ],
+      },
+      {
+        h2: "Notes and questions to bring",
+        paragraphs: [
+          "Write down what concerns you, when you notice it in daily life, your current exercise habits, and what you would like to be able to do. If you have seen a local doctor or local physical therapist, notes on what you were told and any exercises you were given are helpful too; the session is a place to organize that information in Japanese, not to override it.",
+          "This support does not replace local medical care or local physical therapy. If you have strong pain, numbness, weakness, a sudden change, or pain after a fall, please contact local medical services first. The first session is 60 minutes for $79, with payment after scheduling.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Can I join from my phone?",
+        a: "Yes, as long as you can connect to Google Meet. It is easier if you can prop the phone up somewhere stable so your whole body is visible while you move.",
+      },
+      {
+        q: "Can a family member join my first session?",
+        a: "Yes. A family member can sit with you or join the same Google Meet link from another location, including from Japan. Please let us know when scheduling so we can find a time that suits everyone.",
+      },
+    ],
+    related: [
+      "japanese-physical-therapist-online",
+      "scheduling-online-exercise-support-across-time-zones",
+    ],
+  },
 ];
 
 export function getPost(slug: string): BlogPost | undefined {
